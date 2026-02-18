@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+<libri>
+  <libro genere="fantascienza">
+    <autore>Stefano Benni</autore>
+    <titolo>Terra!</titolo>
+    <editore>Mondadori</editore>
+    <anno>1998</anno>
+    <prezzo>10.50</prezzo>
+    </libro>
+  <libro genere="Romanzo rosa">
+    <autore>Maria Sturati</autore>
+    <titolo>Il letto</titolo>
+    <editore>Mondadori</editore>
+    <anno>2002</anno>
+    <prezzo>15.40</prezzo>
+    </libro>
+    <libro genere="Thriller">
+    <autore>Patrick Suskind</autore>
+    <titolo>Il profumo</titolo>
+    <editore>Tea Due</editore>
+    <anno>1985</anno>
+    <prezzo>11.00</prezzo>
+    </libro>
+    <libro genere="Fantasy">
+    <autore>J.R.R Tolkien</autore>
+    <titolo>Il signore degli anelli</titolo>
+    <editore>Mondadori</editore>
+    <anno>1955</anno>
+    <prezzo>32.50</prezzo>
+    </libro>
+</libri>

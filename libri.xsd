@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+ 
+ <xs:element name="libri">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="libro" type="tipo_libro" minOccurs="0" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:complexType name="tipo_libro">
+    <xs:sequence>
+      <xs:element name="autore" type="xs:string"/>
+      <xs:element name="titolo" type="xs:string"/>
+      <xs:element name="editore" type="xs:string"/>
+     
+      <xs:element name="anno">
+        <xs:simpleType>
+          <xs:restriction base="xs:integer">
+            <xs:minInclusive value="1800"/>
+            <xs:maxInclusive value="2100"/>
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+      
+      <xs:element name="prezzo">
+        <xs:simpleType>
+          <xs:restriction base="xs:decimal">
+            <xs:fractionDigits value="2"/>
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+
+    </xs:sequence>
+    <xs:attribute name="genere" type="xs:string" use="required"/>
+  </xs:complexType>
+
+</xs:schema>
+
+      
